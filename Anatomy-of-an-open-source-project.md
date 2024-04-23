@@ -4,7 +4,7 @@ Spending years on one open source project means you’ve gotten to know one open
 
 That said, many open source projects follow a similar organizational structure. Understanding the different community roles and overall process will help you get quickly oriented to any new project.
 
-## People:
+## People
 
 A typical open source project has the following types of people:
 
