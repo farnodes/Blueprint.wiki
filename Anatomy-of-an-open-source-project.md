@@ -1,4 +1,4 @@
-Every open source community is different.
+Every open source community is different. [Link-->](https://opensource.guide/how-to-contribute/)
 
 Spending years on one open source project means you’ve gotten to know one open source project. Move to a different project, and you might find the vocabulary, norms, and communication styles are completely different.
 
