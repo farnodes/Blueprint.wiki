@@ -5,4 +5,4 @@
 ![image](https://github.com/farnodes/Blueprint/assets/57257799/5c633719-b5ec-46e7-b868-52b60512125d)
 
 ## GCP
-![image](https://github.com/farnodes/Blueprint/assets/57257799/313695ea-292a-45ed-8047-caa5fa8af4d4)
+![image](https://github.com/farnodes/Blueprint/assets/57257799/0c8f09d9-db71-42f3-a681-e9bae4195881)
