@@ -6,3 +6,6 @@
 
 ## GCP
 ![image](https://github.com/farnodes/Blueprint/assets/57257799/0c8f09d9-db71-42f3-a681-e9bae4195881)
+
+# ref 
+- re-create based on scenario 
