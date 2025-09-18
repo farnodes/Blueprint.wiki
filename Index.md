@@ -1,4 +1,3 @@
-# Index
 
 * [Anatomy of an open source project](https://github.com/farnodes/Blueprint/wiki/Anatomy-of-an-open-source-project)
 * [Deployment Strategies](https://github.com/farnodes/Blueprint/wiki/Deployment-Strategies)
